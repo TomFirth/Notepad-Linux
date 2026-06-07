@@ -1,0 +1,50 @@
+# =========================
+# .NET build output
+# =========================
+bin/
+obj/
+out/
+publish/
+
+# =========================
+# Avalonia / runtime junk
+# =========================
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+runtimes/
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+.nuget/
+
+# =========================
+# IDE / editor files
+# =========================
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+
+# =========================
+# Debian packaging (IMPORTANT)
+# =========================
+notepad_*.deb
+*.deb
+
+# =========================
+# Local build packaging folder
+# (you keep structure, but ignore output artifacts inside it)
+# =========================
+notepad-deb/usr/share/notepad/*
+!notepad-deb/usr/share/notepad/.keep

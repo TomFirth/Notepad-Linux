@@ -1,0 +1,7 @@
+Package: notepad
+Version: 1.0
+Section: editors
+Priority: optional
+Architecture: amd64
+Maintainer: Tom
+Description: Simple text editor built with Avalonia
